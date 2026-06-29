@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6a11cb, #2575fc, #ff4ecd);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+/* Floating Background Circles */
+.background-circle {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.2;
+    animation: float 6s infinite ease-in-out;
+}
+
+.circle1 {
+    width: 200px;
+    height: 200px;
+    background: #fff;
+    top: 10%;
+    left: 5%;
+}
+
+.circle2 {
+    width: 300px;
+    height: 300px;
+    background: #00f2fe;
+    bottom: 10%;
+    right: 10%;
+}
+
+.circle3 {
+    width: 150px;
+    height: 150px;
+    background: #ff4ecd;
+    top: 50%;
+    left: 80%;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Main Container */
+.container {
+    width: 95%;
+    max-width: 1200px;
+    display: flex;
+    gap: 20px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+/* Left Panel */
+.left-panel {
+    flex: 1;
+    color: white;
+    padding: 20px;
+}
+
+.left-panel h1 {
+    font-size: 40px;
+}
+
+.left-panel h2 {
+    margin-top: 10px;
+    font-weight: 400;
+}
+
+.left-panel p {
+    margin-top: 15px;
+    opacity: 0.9;
+}
+
+.left-panel img {
+    width: 250px;
+    margin-top: 30px;
+    animation: float 4s infinite ease-in-out;
+}
+
+/* Right Panel */
+.right-panel {
+    flex: 1;
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+/* Input Groups */
+.input-group {
+    display: flex;
+    align-items: center;
+    background: rgba(255,255,255,0.2);
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.input-group i {
+    margin-right: 10px;
+    color: white;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+}
+
+.input-group input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+/* Fields */
+.field {
+    margin: 10px 0;
+    color: white;
+}
+
+.field label {
+    font-size: 14px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+/* Gender */
+.gender {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+/* Terms */
+.terms {
+    margin: 10px 0;
+    color: white;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #ff4ecd, #6a11cb);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 78, 205, 0.6);
+}
+
+/* Profile Upload */
+.profile-upload {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.profile-upload img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid white;
+    object-fit: cover;
+}
+
+/* Card Section */
+.card-section {
+    margin-top: 20px;
+    width: 100%;
+}
+
+#customerCard {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    color: white;
+    font-size: 14px;
+}
+i {
+    color: #2874f0;
+    margin-right: 6px;
+}
+
+
+@keyframes fadeInOut {
+    0% { opacity: 0; transform: translate(-50%, -20px); }
+    20% { opacity: 1; transform: translate(-50%, 0); }
+    80% { opacity: 1; }
+    100% { opacity: 0; transform: translate(-50%, -20px); }
+}
+/* Responsive */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left-panel {
+        text-align: center;
+    }
+}

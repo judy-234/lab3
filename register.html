@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNest | Customer Registration</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-circle circle1"></div>
+<div class="background-circle circle2"></div>
+<div class="background-circle circle3"></div>
+
+<div class="container">
+
+    <!-- Left Section -->
+    <div class="left-panel">
+
+        <h1>🛍 ShopNest</h1>
+
+        <h2>Your Shopping Journey Starts Here!</h2>
+
+        <p>
+            Register today to unlock amazing deals, exciting discounts,
+            and a personalized shopping experience.
+        </p>
+
+        <img src="https://cdn-icons-png.flaticon.com/512/869/869636.png"
+             alt="Shopping">
+
+    </div>
+
+
+    <!-- Right Section -->
+    <div class="right-panel">
+
+        <h2>Create Your Account</h2>
+
+        <form id="registrationForm">
+
+            <!-- Profile Upload -->
+
+            <div class="profile-upload">
+
+                <img id="previewImage"
+                     src="https://cdn-icons-png.flaticon.com/512/149/149071.png">
+
+                <label class="upload-btn">
+
+                    <i class="fa-solid fa-camera"></i>
+
+                    Upload Profile
+
+                    <input
+                        type="file"
+                        id="profileImage"
+                        accept="image/*">
+
+                </label>
+
+            </div>
+
+            <!-- Full Name -->
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-user"></i>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name">
+
+            </div>
+
+
+            <!-- Username -->
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-id-card"></i>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Username">
+
+            </div>
+
+
+            <!-- Email -->
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address">
+
+            </div>
+
+
+            <!-- Password -->
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Password">
+
+                <i
+                    class="fa-solid fa-eye"
+                    id="togglePassword"></i>
+
+            </div>
+
+            <small id="strength"></small>
+
+
+            <!-- Phone -->
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Mobile Number">
+
+            </div>
+
+
+            <!-- Date -->
+
+            <div class="field">
+
+                <label>Date of Birth</label>
+
+                <input
+                    type="date"
+                    id="dob">
+
+            </div>
+
+
+            <!-- State -->
+
+            <div class="field">
+
+                <label>Select State</label>
+
+                <select id="state">
+
+                    <option value="">Choose State</option>
+
+                    <option>Tamil Nadu</option>
+                    <option>Karnataka</option>
+                    <option>Kerala</option>
+                    <option>Andhra Pradesh</option>
+                    <option>Telangana</option>
+                    <option>Maharashtra</option>
+                    <option>Goa</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Gender -->
+
+            <div class="field">
+
+                <label>Gender</label>
+
+                <div class="gender">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Male">
+                        Male
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Other">
+                        Other
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- Address -->
+
+            <div class="field">
+
+                <label>Delivery Address</label>
+
+                <textarea
+                    id="address"
+                    rows="4"
+                    placeholder="Enter your address"></textarea>
+
+            </div>
+
+
+            <!-- Terms -->
+
+            <div class="terms">
+
+                <input
+                    type="checkbox"
+                    id="terms">
+
+                <label for="terms">
+                    I agree to the Terms & Conditions
+                </label>
+
+            </div>
+
+
+            <!-- Button -->
+
+            <button
+                type="button"
+                id="registerBtn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+                <button id="themeToggle" class="theme-btn"🌙 Dark Mode>
+
+                CREATE ACCOUNT
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- Membership Card -->
+
+<section class="card-section">
+
+    <div id="customerCard"></div>
+
+</section>
+
+<footer>
+
+    © 2026 ShopNest | Customer Registration Portal
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
